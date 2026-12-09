@@ -10,10 +10,11 @@ Homebrew tap for [@alexremn](https://github.com/alexremn)'s tools.
 | [finalizer-doctor](https://github.com/alexremn/finalizer-doctor) | `brew install alexremn/tap/finalizer-doctor` | Safely diagnose/clear finalizers on stuck-`Terminating` Kubernetes resources (`kubectl finalizer-doctor` / `kubectl fid`) |
 | [keyspan](https://github.com/alexremn/keyspan) | `brew install alexremn/tap/keyspan` | Secret blast-radius graph — "if I rotate this credential, what breaks and who owns it?" |
 | [kubectl-fieldlord](https://github.com/alexremn/kubectl-fieldlord) | `brew install alexremn/tap/kubectl-fieldlord` | Explain Server-Side Apply field ownership, drift, and clobber risk |
+| [spendd](https://github.com/alexremn/spendd) | `brew install alexremn/tap/spendd` | AI spend by team, service and model from OpenTelemetry GenAI telemetry, reconciled against the provider bill |
 
 ## How this tap is maintained
 
 Casks under `Casks/` are generated and committed automatically by
 [GoReleaser](https://goreleaser.com) from each project's release workflow on every
-tagged release, except `cardinalityd`, which its own release workflow
-writes (`tools/homebrew-cask.sh`). Do not edit them by hand.
+tagged release, except `cardinalityd` and `spendd`, whose own release workflows
+write them (`tools/homebrew-cask.sh`). Do not edit them by hand.
