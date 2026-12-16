@@ -1,24 +1,24 @@
 # Written by the release workflow of alexremn/cardinalityd. Do not edit.
 cask "cardinalityd" do
-  version "0.2.1"
+  version "0.2.2"
 
   on_macos do
     on_arm do
-      sha256 "2671cddc8df6e00ae22f8b727f87e631b21d24cda21eead6c0e425af8cbabee3"
+      sha256 "232f97b335ec6944dab9c1f8275b3207413dc7963cf75b51a20fe4fba16aa0d4"
       url "https://github.com/alexremn/cardinalityd/releases/download/v#{version}/cardinalityd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "09ef449c8563f73bdc5a39928394e211c66c062732f93fe78f4e1d4894499996"
+      sha256 "18c8ede5b4c517102556c5e2482544467467b487514868441ad1b40bb88bafd1"
       url "https://github.com/alexremn/cardinalityd/releases/download/v#{version}/cardinalityd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f59c625d3ca09aa07764bfe4fc3fc36adca941bcfe02390269c14f81573f87cd"
+      sha256 "f68c97724626041027f92706bcdd95e3c71ef41600266997fd52d9b7560d4c5a"
       url "https://github.com/alexremn/cardinalityd/releases/download/v#{version}/cardinalityd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "aca8f61ae51bebcc63e7d298ee53e613b1cbc2b96b53125250e4cfea4f78afec"
+      sha256 "8cc5cc4c36e3199d4882970a23ed4651b61187c28abe3f1bc18fff87e9ee7a76"
       url "https://github.com/alexremn/cardinalityd/releases/download/v#{version}/cardinalityd_#{version}_linux_amd64.tar.gz"
     end
   end
