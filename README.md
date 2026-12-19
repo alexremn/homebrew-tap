@@ -13,6 +13,7 @@ Homebrew tap for [@alexremn](https://github.com/alexremn)'s tools.
 | [kubectl-agentguard](https://github.com/alexremn/kubectl-agentguard) | `brew install alexremn/tap/kubectl-agentguard` | Audit Kubernetes RBAC and EKS IAM for what a hijacked or buggy AI agent could do with its permissions |
 | [kubectl-fieldlord](https://github.com/alexremn/kubectl-fieldlord) | `brew install alexremn/tap/kubectl-fieldlord` | Explain Server-Side Apply field ownership, drift, and clobber risk |
 | [spendd](https://github.com/alexremn/spendd) | `brew install alexremn/tap/spendd` | AI spend by team, service and model from OpenTelemetry GenAI telemetry, reconciled against the provider bill |
+| [tokencensus](https://github.com/alexremn/tokencensus) | `brew install alexremn/tap/tokencensus` | Inventory of AI-tool logins, MCP credentials, `.env` keys and CI tokens, scored by what to rotate first |
 
 ## How this tap is maintained
 
