@@ -6,25 +6,25 @@ cask "finalizer-doctor" do
     end
   end
 
-  version "0.1.11"
+  version "0.1.12"
 
   on_macos do
     on_arm do
-      sha256 "dc7c60e47940b5790255220c653a080d775d3fda3248209fd54869ed7a41188e"
+      sha256 "9775b11f7acfbd557dc7f9f7ce0344548447a8ef2f644c6610a20f67155b56de"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5ba488f61b7bd4fb020f55f4c986a3ea69ef2d2e839cef14d9102790abbb9175"
+      sha256 "9c8b7de770491413bae49466dc4647a1a36deab59f557515820f87392ec71441"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b2364b7b70a54e9323a43a3e933720f0741dd186bc613f8d89fcd291d8cceab2"
+      sha256 "ff4e77b42f70272be452342b647f59f08fcc9b70d1315962e55f13fa7cbd13d2"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0c4f4a7a671ee16be86fcd1ea50e4bc799a3b0a6bea340e4eefd00f943eec78a"
+      sha256 "466d2f25bdb3dc05db067dc42c62f38b1a0e95ccc21d41c921cbcd1759e2da74"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_linux_amd64.tar.gz"
     end
   end
