@@ -6,25 +6,25 @@ cask "kubectl-fieldlord" do
     end
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "4c7beac3cbb781d2754f1f53d9fac9c057003fa4e60d0b6189b454014097c7b0"
+      sha256 "3694e97df233b84999031b4c51b9718555cbd03c9c267fa6c3e0b60f3a641b4d"
       url "https://github.com/alexremn/kubectl-fieldlord/releases/download/v#{version}/kubectl-fieldlord_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "485ac770371fd9823cd8e42a62f0b62c54009ca73a6f63be5a9e3f35810d8c54"
+      sha256 "1fd3734508a93c3e7892823dfe052104b19edf43f15ab297c80c8c0064fb4877"
       url "https://github.com/alexremn/kubectl-fieldlord/releases/download/v#{version}/kubectl-fieldlord_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6196fe3db161e685ff0c3f7a2d265b2e010f0cb39b00b36bc60ba401f9678cc3"
+      sha256 "7fed7931f0beda5d444addb467281d40a990a638a103bffbecf1c6f22188b59c"
       url "https://github.com/alexremn/kubectl-fieldlord/releases/download/v#{version}/kubectl-fieldlord_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "13c7a7c83794a3daff1ee198d20f225cc3771ae2997a8957c7ac2cc2dc3f65a0"
+      sha256 "6b1dfb56019e1319dd1a45503e70a72808d3d0375f56dc7613840301d8ada3a4"
       url "https://github.com/alexremn/kubectl-fieldlord/releases/download/v#{version}/kubectl-fieldlord_linux_amd64.tar.gz"
     end
   end
