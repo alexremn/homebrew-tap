@@ -6,25 +6,25 @@ cask "finalizer-doctor" do
     end
   end
 
-  version "0.1.13"
+  version "0.2.0"
 
   on_macos do
     on_arm do
-      sha256 "b2b8663412960f33e3593052e0e610c46b8debe8d417470bfc724f1071fd2f0c"
+      sha256 "83734763c07a096551978e0ec2cdb87d62cfd669dc5c45ba18227216f8ef07c0"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "221bcfa7e9fb49c63449ae824cf6b16cf9c1acfe1b01de94f74be66c8f7d09f2"
+      sha256 "33901343f439090dca54f42ee1a7b08441566a334b1f023618ebe135c26ba683"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "07c5751567ac40a541c4ced0e69dadca64a883b8c568904d8c3f83a185710c16"
+      sha256 "5cf281408d220416b5ab85d095b5162f69d3ca7807c4acaf4bd4d59b2f88584d"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "650d1e8e89626922fa3a8572555665f37de609e42a448cbb187ccdca0d855e02"
+      sha256 "a9d340396d0f3df1092e29364b79ef2da40dfae5def3a1af6cec0729cace0b30"
       url "https://github.com/alexremn/finalizer-doctor/releases/download/v#{version}/finalizer-doctor_linux_amd64.tar.gz"
     end
   end
@@ -39,6 +39,8 @@ cask "finalizer-doctor" do
 
   binary "kubectl-finalizer_doctor"
   binary "kubectl-fid"
+  binary "kubectl_complete-finalizer_doctor"
+  binary "kubectl_complete-fid"
 
   zap :not_required
 
