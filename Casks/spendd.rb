@@ -1,24 +1,24 @@
 # Written by the release workflow of alexremn/spendd. Do not edit.
 cask "spendd" do
-  version "0.1.7"
+  version "0.1.8"
 
   on_macos do
     on_arm do
-      sha256 "664ce4c67c9f759392da4c194867b82506c9132f8660878d3bda6f0e2981f0dd"
+      sha256 "f4f97d1f7f82c51afdab223ee509d257b859fea5891db8cba159f38be942160d"
       url "https://github.com/alexremn/spendd/releases/download/v#{version}/spendd_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "244ff9181d89125c7a85ed8a0c5ce1c2bf39e84962626b9bf94cf3248341150a"
+      sha256 "5ff071b369c3cf71f0601c818fa72222919d70e57a750e0811a1b5d8e9e46536"
       url "https://github.com/alexremn/spendd/releases/download/v#{version}/spendd_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8bc4fd2d099d546a1857f74dd6e1c30f981d689c906e6c3a072bf3e75d6a937e"
+      sha256 "c8793764ddc3b62d872023df7e3b6815e853582af7ec94d37adb17eac35d7fdd"
       url "https://github.com/alexremn/spendd/releases/download/v#{version}/spendd_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "797d95a5196b358b8cc46a71cd79b385548bf4ca51a5ddf10c21e18743c061fe"
+      sha256 "be628c2c1f784c6d22b974d2aed4c9720849dbe1032aceb2dd4be63aeb49698a"
       url "https://github.com/alexremn/spendd/releases/download/v#{version}/spendd_#{version}_linux_amd64.tar.gz"
     end
   end
