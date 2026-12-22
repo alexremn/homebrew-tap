@@ -6,25 +6,25 @@ cask "kubectl-agentguard" do
     end
   end
 
-  version "0.2.2"
+  version "0.3.0"
 
   on_macos do
     on_arm do
-      sha256 "456f29e0fbdbe844ff1348274bbcb22fbd94444f8ff62252cbc157125e74dedb"
+      sha256 "e2284c1aea2a4a9a3e9423f7d96b2eee84964ea49a6596b7d3ad2b745c628f83"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "59c9c8550a0f613b0c33f1c1daf5c10a30433d2eb9afccf03816ed58e5cf6006"
+      sha256 "737f7338993eb443562b5136b91ee82ae71a3fc0f3ea4281ac517ffbcafb9c54"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e0449402a565437516c18108bd840a9b43a46d88340100271ef3b495593c624f"
+      sha256 "230361982633369caa6be315add9a56947b53be7712d0c6eaf2fa91006a0c1bf"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "741907cabd91bbfc1f8118088036bd0ddf2185b5697e9a05a5f3e5e01d22b72b"
+      sha256 "eca91b1d69b4f18ee9849addaac71172b00a98c0c983d1e1e44ee9b402c4aaf3"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_linux_amd64.tar.gz"
     end
   end
