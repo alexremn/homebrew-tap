@@ -6,25 +6,25 @@ cask "kubectl-agentguard" do
     end
   end
 
-  version "0.5.0"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      sha256 "1a7afcdfc59e578f9cbc65e18b6d5e79922071d7973938faf0fcfef074dc72ad"
+      sha256 "fd92c900881d98c928462149f128b2eca425f3bb85716e025911caf891f51e26"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f3c2e03ee9d1631a20e37f649b24bf73290b5ae92afe2eea2cf47bd39263846f"
+      sha256 "833b5340c77e4d22d3fbd6ad0001bc2a3cd6865f32dea2143056c59578e5d593"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fb86d51f907127442e7e0ba93009b40e7f9eaef25252c75329792a77f983c911"
+      sha256 "94d456d13ede6cc49d714d2f802febfc48656f5a3f36b8c54d9aab7743abd3e7"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "90154759c56c7d8e65f04afbfbb28f1893d23d1570be013284f2aaa3987f5449"
+      sha256 "f5400ab8c4035bf2df88038ba614d7ebd6f49776600ee66612e5e29def9c7104"
       url "https://github.com/alexremn/kubectl-agentguard/releases/download/v#{version}/kubectl-agentguard_linux_amd64.tar.gz"
     end
   end
@@ -41,7 +41,7 @@ cask "kubectl-agentguard" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Installed as a kubectl plugin on your PATH:
       kubectl agentguard audit -f <file-or-directory> --all-subjects
   EOS
